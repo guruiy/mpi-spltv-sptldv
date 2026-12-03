@@ -2,7 +2,8 @@ name: Deploy MPI Linear to GitHub Pages
 
 on:
   push:
-    branches: ["main", "master"]
+    branches-ignore:
+      - gh-pages
   workflow_dispatch:
 
 permissions:
@@ -31,12 +32,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Install dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+        run: npm install --legacy-peer-deps
 
       - name: Build static site
         env:
