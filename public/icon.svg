@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="#111C33" stroke="#1E293B" stroke-width="4"/>
+  <!-- Coordinate Grid -->
+  <g stroke="#1E293B" stroke-width="2">
+    <line x1="128" y1="84" x2="128" y2="428"/>
+    <line x1="256" y1="84" x2="256" y2="428"/>
+    <line x1="384" y1="84" x2="384" y2="428"/>
+    <line x1="84" y1="128" x2="428" y2="128"/>
+    <line x1="84" y1="256" x2="428" y2="256"/>
+    <line x1="84" y1="384" x2="428" y2="384"/>
+  </g>
+  <!-- Feasible Region (DHP) Polygon -->
+  <polygon points="116,396 116,184 268,156 364,292 284,396" fill="#0D9488" fill-opacity="0.34"/>
+  <!-- Main Axes -->
+  <line x1="116" y1="76" x2="116" y2="424" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <line x1="88" y1="396" x2="436" y2="396" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Solid & Dashed Linear Constraints -->
+  <line x1="92" y1="188" x2="404" y2="130" stroke="#14B8A6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="210" y1="88" x2="416" y2="380" stroke="#F59E0B" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 14"/>
+  <line x1="256" y1="428" x2="404" y2="236" stroke="#38BDF8" stroke-width="9" stroke-linecap="round"/>
+  <!-- Intersection / Solution Nodes -->
+  <circle cx="268" cy="156" r="16" fill="#F8FAFC" stroke="#0F766E" stroke-width="8"/>
+  <circle cx="364" cy="292" r="14" fill="#F59E0B" stroke="#0F172A" stroke-width="5"/>
+  <circle cx="116" cy="184" r="12" fill="#14B8A6" stroke="#0F172A" stroke-width="5"/>
+</svg>
